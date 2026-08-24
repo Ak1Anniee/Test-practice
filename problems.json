@@ -1,0 +1,112 @@
+[
+  {
+    "id": "TA-001",
+    "title": "Task Management System",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL"
+    ],
+    "document": "problems/TA-001-task-management-system.docx"
+  },
+  {
+    "id": "TA-002",
+    "title": "Expense Tracker",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL"
+    ],
+    "document": "problems/TA-002-expense-tracker.docx"
+  },
+  {
+    "id": "TA-003",
+    "title": "Inventory Management API",
+    "difficulty": "Beginner",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL",
+      "JavaScript"
+    ],
+    "document": "problems/TA-003-inventory-management-api.docx"
+  },
+  {
+    "id": "TA-004",
+    "title": "Event Registration Platform",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL"
+    ],
+    "document": "problems/TA-004-event-registration-platform.docx"
+  },
+  {
+    "id": "TA-005",
+    "title": "Support Ticket System",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL"
+    ],
+    "document": "problems/TA-005-support-ticket-system.docx"
+  },
+  {
+    "id": "TA-006",
+    "title": "URL Bookmark Manager",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL"
+    ],
+    "document": "problems/TA-006-url-bookmark-manager.docx"
+  },
+  {
+    "id": "TA-007",
+    "title": "Job Application Tracker",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API",
+      "SQL"
+    ],
+    "document": "problems/TA-007-job-application-tracker.docx"
+  },
+  {
+    "id": "TA-008",
+    "title": "Mini Chat Application",
+    "difficulty": "Beginner",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST API"
+    ],
+    "document": "problems/TA-008-mini-chat-application.docx"
+  }
+]
